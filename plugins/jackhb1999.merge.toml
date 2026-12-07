@@ -25,8 +25,9 @@ package = "https://github.com/jackhb1999/merge/releases/download/v0.2.3/jackhb19
 sha256 = "c676a968c63c76ddb8505de3a29dd5d5d5b0e6f53ac0c3daf16795645302e8d4"
 
 # 0.2.4 makes the Refresh button and reopening the view re-read git status,
-# so a staged-then-edited file returns to the working area.
+# so a staged-then-edited file returns to the working area. It also decodes
+# git-quoted UTF-8 path bytes before matching files in a full diff.
 [[versions]]
 version = "0.2.4"
 package = "https://github.com/jackhb1999/merge/releases/download/v0.2.4/jackhb1999.merge-0.2.4.oiplugin"
-sha256 = "89d501a1f319a5e86b3a78fa4a763884d54c26040417c80f524060a9919cada6"
+sha256 = "5ced3c63d756a6634167d7f7eb76a3d02668a61899278bc91c4ce0d99afffd6b"
