@@ -32,3 +32,11 @@ sha256 = "d5f3032a2d931e0a230de7794033357c094110b3c03a6de9ec5105953595c5c8"
 version = "0.2.4"
 package = "https://github.com/jackhb1999/merge/releases/download/v0.2.4/jackhb1999.merge-0.2.4.oiplugin"
 sha256 = "5ced3c63d756a6634167d7f7eb76a3d02668a61899278bc91c4ce0d99afffd6b"
+
+# 0.2.5 adds pull/push remote-branch selectors on the header line, refreshes
+# the working and staged files even when a git action times out, and remembers
+# each choice per repository and local branch through host storage.
+[[versions]]
+version = "0.2.5"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.5/jackhb1999.merge-0.2.5.oiplugin"
+sha256 = "cf141610a794f05516849e1539042a29960a459e972f4fae343e4810f99628cd"
