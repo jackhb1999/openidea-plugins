@@ -18,11 +18,12 @@ sha256 = "47ac01e1cbb56243610663445e89537caa68463e00b17db811a93cd5c798cfe5"
 
 # 0.2.3 lists every worktree in the opened folder by relative path, closes
 # dropdowns after a choice, runs pull/push in a cancellable task, and reads
-# diffs once per section with a size guard.
+# diffs once per section with a size guard. The published asset was replaced
+# to decode git-quoted UTF-8 path bytes before matching full diffs.
 [[versions]]
 version = "0.2.3"
 package = "https://github.com/jackhb1999/merge/releases/download/v0.2.3/jackhb1999.merge-0.2.3.oiplugin"
-sha256 = "c676a968c63c76ddb8505de3a29dd5d5d5b0e6f53ac0c3daf16795645302e8d4"
+sha256 = "d5f3032a2d931e0a230de7794033357c094110b3c03a6de9ec5105953595c5c8"
 
 # 0.2.4 makes the Refresh button and reopening the view re-read git status,
 # so a staged-then-edited file returns to the working area. It also decodes
