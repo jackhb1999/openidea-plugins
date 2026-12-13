@@ -1,0 +1,9 @@
+repository = "https://github.com/jackhb1999/amper"
+
+# 0.1.2 places module-aware commands under each detected module and passes the
+# module with the CLI's correct flag, updates build/test icons, and adds richer
+# dependency results with detail view and selected-coordinate copying.
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.2/jackhb1999.amper-0.1.2.oiplugin"
+sha256 = "8ee0ac3123da1304e765ca84349faca7464969ad9020a116992e96ce0e729452"
