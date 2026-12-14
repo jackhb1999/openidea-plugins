@@ -1,9 +1,10 @@
 repository = "https://github.com/jackhb1999/amper"
 
-# 0.1.2 places module-aware commands under each detected module and passes the
-# module with the CLI's correct flag, updates build/test icons, and adds richer
-# dependency results with detail view and selected-coordinate copying.
+# 0.1.3 documents when the plugin invokes the local kotlin CLI and what it
+# sends to api.klibs.io, includes the Apache-2.0 license text in the signed
+# archive, and switches the project license to Apache-2.0. It also carries the
+# 0.1.2 module-command tree and dependency-view improvements.
 [[versions]]
-version = "0.1.2"
-package = "https://github.com/jackhb1999/amper/releases/download/v0.1.2/jackhb1999.amper-0.1.2.oiplugin"
-sha256 = "8ee0ac3123da1304e765ca84349faca7464969ad9020a116992e96ce0e729452"
+version = "0.1.3"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.3/jackhb1999.amper-0.1.3.oiplugin"
+sha256 = "c533d9660222c5505d27fa942189d1b7e7ffb8035564f6fd9b71fcfba9188279"
