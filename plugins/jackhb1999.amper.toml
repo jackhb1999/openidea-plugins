@@ -7,3 +7,11 @@ repository = "https://github.com/jackhb1999/amper"
 version = "0.1.5"
 package = "https://github.com/jackhb1999/amper/releases/download/v0.1.5/jackhb1999.amper-0.1.5.oiplugin"
 sha256 = "62b233a67152bc2d9d34445806ad1c3c5e5b8b715918b3d63d5fc2d2c9d6cb7c"
+
+# 0.1.6 adds a project-bundled Kotlin CLI switch, IDE Run window launches with
+# live output and Stop support, separate library modules, Kotlin-themed icons,
+# and an immediate dependency-form refresh on platform changes.
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.6/jackhb1999.amper-0.1.6.oiplugin"
+sha256 = "02291d8449bd39a2c93f04c8e9e250660f33188f940f394f556b7b3d710304d2"
